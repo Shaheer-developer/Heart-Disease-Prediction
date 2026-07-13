@@ -30,7 +30,7 @@ To improve model performance, domain-specific features were engineered:
 * **PCA (Principal Component Analysis)**: Explored dimensionality reduction for continuous variables to isolate the most significant variance components.
 
 ### 3. Model Training & Evaluation
-*(Add your specific models here, e.g., Logistic Regression, Random Forest, XGBoost)*
+* Used Logistic Regression, Random Forest and XGBoost
 * Models were trained to classify the presence or absence of heart disease.
 * Performance was evaluated using standard classification metrics (Accuracy, Precision, Recall, F1-Score).
 
